@@ -1,0 +1,106 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.phonecam"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="33" />
+10
+11    <uses-feature android:name="android.hardware.camera" />
+11-->/home/estifanos/Desktop/project-camera/android/app/src/main/AndroidManifest.xml:4:5-60
+11-->/home/estifanos/Desktop/project-camera/android/app/src/main/AndroidManifest.xml:4:19-57
+12    <uses-feature android:name="android.hardware.camera.any" />
+12-->/home/estifanos/Desktop/project-camera/android/app/src/main/AndroidManifest.xml:5:5-64
+12-->/home/estifanos/Desktop/project-camera/android/app/src/main/AndroidManifest.xml:5:19-61
+13
+14    <uses-permission android:name="android.permission.INTERNET" />
+14-->/home/estifanos/Desktop/project-camera/android/app/src/main/AndroidManifest.xml:6:5-67
+14-->/home/estifanos/Desktop/project-camera/android/app/src/main/AndroidManifest.xml:6:22-64
+15    <uses-permission android:name="android.permission.CAMERA" />
+15-->/home/estifanos/Desktop/project-camera/android/app/src/main/AndroidManifest.xml:7:5-65
+15-->/home/estifanos/Desktop/project-camera/android/app/src/main/AndroidManifest.xml:7:22-62
+16    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+16-->/home/estifanos/Desktop/project-camera/android/app/src/main/AndroidManifest.xml:8:5-77
+16-->/home/estifanos/Desktop/project-camera/android/app/src/main/AndroidManifest.xml:8:22-74
+17    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CAMERA" />
+17-->/home/estifanos/Desktop/project-camera/android/app/src/main/AndroidManifest.xml:9:5-84
+17-->/home/estifanos/Desktop/project-camera/android/app/src/main/AndroidManifest.xml:9:22-81
+18    <uses-permission android:name="android.permission.WAKE_LOCK" />
+18-->/home/estifanos/Desktop/project-camera/android/app/src/main/AndroidManifest.xml:10:5-68
+18-->/home/estifanos/Desktop/project-camera/android/app/src/main/AndroidManifest.xml:10:22-65
+19
+20    <permission
+20-->[androidx.core:core:1.9.0] /home/estifanos/.gradle/caches/8.12/transforms/a8dfe98999a391c81273461009065032/transformed/core-1.9.0/AndroidManifest.xml:22:5-24:47
+21        android:name="com.phonecam.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+21-->[androidx.core:core:1.9.0] /home/estifanos/.gradle/caches/8.12/transforms/a8dfe98999a391c81273461009065032/transformed/core-1.9.0/AndroidManifest.xml:23:9-81
+22        android:protectionLevel="signature" />
+22-->[androidx.core:core:1.9.0] /home/estifanos/.gradle/caches/8.12/transforms/a8dfe98999a391c81273461009065032/transformed/core-1.9.0/AndroidManifest.xml:24:9-44
+23
+24    <uses-permission android:name="com.phonecam.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+24-->[androidx.core:core:1.9.0] /home/estifanos/.gradle/caches/8.12/transforms/a8dfe98999a391c81273461009065032/transformed/core-1.9.0/AndroidManifest.xml:26:5-97
+24-->[androidx.core:core:1.9.0] /home/estifanos/.gradle/caches/8.12/transforms/a8dfe98999a391c81273461009065032/transformed/core-1.9.0/AndroidManifest.xml:26:22-94
+25
+26    <application
+26-->/home/estifanos/Desktop/project-camera/android/app/src/main/AndroidManifest.xml:11:5-24:19
+27        android:allowBackup="true"
+27-->/home/estifanos/Desktop/project-camera/android/app/src/main/AndroidManifest.xml:12:9-35
+28        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+28-->[androidx.core:core:1.9.0] /home/estifanos/.gradle/caches/8.12/transforms/a8dfe98999a391c81273461009065032/transformed/core-1.9.0/AndroidManifest.xml:28:18-86
+29        android:debuggable="true"
+30        android:extractNativeLibs="false"
+31        android:label="PhoneCam"
+31-->/home/estifanos/Desktop/project-camera/android/app/src/main/AndroidManifest.xml:13:9-33
+32        android:testOnly="true"
+33        android:theme="@style/AppTheme" >
+33-->/home/estifanos/Desktop/project-camera/android/app/src/main/AndroidManifest.xml:14:9-40
+34        <activity
+34-->/home/estifanos/Desktop/project-camera/android/app/src/main/AndroidManifest.xml:15:9-21:20
+35            android:name="com.phonecam.MainActivity"
+35-->/home/estifanos/Desktop/project-camera/android/app/src/main/AndroidManifest.xml:15:19-47
+36            android:exported="true" >
+36-->/home/estifanos/Desktop/project-camera/android/app/src/main/AndroidManifest.xml:16:13-36
+37            <intent-filter>
+37-->/home/estifanos/Desktop/project-camera/android/app/src/main/AndroidManifest.xml:17:13-20:29
+38                <action android:name="android.intent.action.MAIN" />
+38-->/home/estifanos/Desktop/project-camera/android/app/src/main/AndroidManifest.xml:18:17-69
+38-->/home/estifanos/Desktop/project-camera/android/app/src/main/AndroidManifest.xml:18:25-66
+39
+40                <category android:name="android.intent.category.LAUNCHER" />
+40-->/home/estifanos/Desktop/project-camera/android/app/src/main/AndroidManifest.xml:19:17-77
+40-->/home/estifanos/Desktop/project-camera/android/app/src/main/AndroidManifest.xml:19:27-74
+41            </intent-filter>
+42        </activity>
+43
+44        <service
+44-->/home/estifanos/Desktop/project-camera/android/app/src/main/AndroidManifest.xml:22:9-23:54
+45            android:name="com.phonecam.CameraService"
+45-->/home/estifanos/Desktop/project-camera/android/app/src/main/AndroidManifest.xml:22:18-47
+46            android:foregroundServiceType="camera" />
+46-->/home/estifanos/Desktop/project-camera/android/app/src/main/AndroidManifest.xml:23:13-51
+47
+48        <provider
+48-->[androidx.emoji2:emoji2:1.2.0] /home/estifanos/.gradle/caches/8.12/transforms/ead12366dab77c2ae1f9baec86464ae8/transformed/emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+49            android:name="androidx.startup.InitializationProvider"
+49-->[androidx.emoji2:emoji2:1.2.0] /home/estifanos/.gradle/caches/8.12/transforms/ead12366dab77c2ae1f9baec86464ae8/transformed/emoji2-1.2.0/AndroidManifest.xml:25:13-67
+50            android:authorities="com.phonecam.androidx-startup"
+50-->[androidx.emoji2:emoji2:1.2.0] /home/estifanos/.gradle/caches/8.12/transforms/ead12366dab77c2ae1f9baec86464ae8/transformed/emoji2-1.2.0/AndroidManifest.xml:26:13-68
+51            android:exported="false" >
+51-->[androidx.emoji2:emoji2:1.2.0] /home/estifanos/.gradle/caches/8.12/transforms/ead12366dab77c2ae1f9baec86464ae8/transformed/emoji2-1.2.0/AndroidManifest.xml:27:13-37
+52            <meta-data
+52-->[androidx.emoji2:emoji2:1.2.0] /home/estifanos/.gradle/caches/8.12/transforms/ead12366dab77c2ae1f9baec86464ae8/transformed/emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+53                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+53-->[androidx.emoji2:emoji2:1.2.0] /home/estifanos/.gradle/caches/8.12/transforms/ead12366dab77c2ae1f9baec86464ae8/transformed/emoji2-1.2.0/AndroidManifest.xml:30:17-75
+54                android:value="androidx.startup" />
+54-->[androidx.emoji2:emoji2:1.2.0] /home/estifanos/.gradle/caches/8.12/transforms/ead12366dab77c2ae1f9baec86464ae8/transformed/emoji2-1.2.0/AndroidManifest.xml:31:17-49
+55            <meta-data
+55-->[androidx.lifecycle:lifecycle-process:2.4.1] /home/estifanos/.gradle/caches/8.12/transforms/21f8c17c0e52a8056e7520d61425a884/transformed/lifecycle-process-2.4.1/AndroidManifest.xml:31:13-33:52
+56                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+56-->[androidx.lifecycle:lifecycle-process:2.4.1] /home/estifanos/.gradle/caches/8.12/transforms/21f8c17c0e52a8056e7520d61425a884/transformed/lifecycle-process-2.4.1/AndroidManifest.xml:32:17-78
+57                android:value="androidx.startup" />
+57-->[androidx.lifecycle:lifecycle-process:2.4.1] /home/estifanos/.gradle/caches/8.12/transforms/21f8c17c0e52a8056e7520d61425a884/transformed/lifecycle-process-2.4.1/AndroidManifest.xml:33:17-49
+58        </provider>
+59    </application>
+60
+61</manifest>
