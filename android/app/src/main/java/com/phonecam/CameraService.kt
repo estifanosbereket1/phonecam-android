@@ -308,3 +308,4 @@ class CameraService : Service() {
         @Volatile var previewSurface: Surface? = null
     }
 }
+# updated
