@@ -310,3 +310,4 @@ class CameraService : Service() {
 }
 # updated
 # h264 encoding
+# open failure
