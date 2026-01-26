@@ -42,3 +42,4 @@ object PhoneCamStats {
     }
 }
 # updated
+# fps tracking
