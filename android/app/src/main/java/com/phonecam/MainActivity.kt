@@ -600,3 +600,4 @@ class MainActivity : AppCompatActivity() {
 # updated
 # wire up
 # runtime permission
+# resolution select
