@@ -187,3 +187,4 @@ class StreamServer(
 }
 # updated
 # disconnect crash
+# usb detach
