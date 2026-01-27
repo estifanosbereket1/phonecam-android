@@ -312,3 +312,4 @@ class CameraService : Service() {
 # h264 encoding
 # open failure
 # foreground service
+# resource release
