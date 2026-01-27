@@ -601,3 +601,4 @@ class MainActivity : AppCompatActivity() {
 # wire up
 # runtime permission
 # resolution select
+# stop button
