@@ -313,3 +313,4 @@ class CameraService : Service() {
 # open failure
 # foreground service
 # resource release
+# encoder config
