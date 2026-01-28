@@ -314,3 +314,4 @@ class CameraService : Service() {
 # foreground service
 # resource release
 # encoder config
+# camera switch
