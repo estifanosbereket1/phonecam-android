@@ -43,3 +43,4 @@ object PhoneCamStats {
 }
 # updated
 # fps tracking
+# bitrate display
