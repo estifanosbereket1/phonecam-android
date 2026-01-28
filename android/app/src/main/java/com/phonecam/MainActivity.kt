@@ -602,3 +602,4 @@ class MainActivity : AppCompatActivity() {
 # runtime permission
 # resolution select
 # stop button
+# camera toggle
