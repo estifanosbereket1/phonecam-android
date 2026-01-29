@@ -315,3 +315,4 @@ class CameraService : Service() {
 # resource release
 # encoder config
 # camera switch
+# no back camera
