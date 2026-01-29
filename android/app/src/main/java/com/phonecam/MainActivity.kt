@@ -603,3 +603,4 @@ class MainActivity : AppCompatActivity() {
 # resolution select
 # stop button
 # camera toggle
+# auto start
