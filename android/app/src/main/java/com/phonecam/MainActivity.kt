@@ -604,3 +604,4 @@ class MainActivity : AppCompatActivity() {
 # stop button
 # camera toggle
 # auto start
+# quality selector
