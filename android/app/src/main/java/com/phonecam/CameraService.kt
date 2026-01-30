@@ -316,3 +316,4 @@ class CameraService : Service() {
 # encoder config
 # camera switch
 # no back camera
+# bitrate adjust
