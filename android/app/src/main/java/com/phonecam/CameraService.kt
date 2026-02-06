@@ -317,3 +317,4 @@ class CameraService : Service() {
 # camera switch
 # no back camera
 # bitrate adjust
+# surface release
