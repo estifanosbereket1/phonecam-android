@@ -190,3 +190,4 @@ class StreamServer(
 # usb detach
 # duplicate fix
 # write loop
+# stream freeze
