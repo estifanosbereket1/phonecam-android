@@ -46,3 +46,4 @@ object PhoneCamStats {
 # bitrate display
 # main thread
 # stats reset
+# stats pause fix
