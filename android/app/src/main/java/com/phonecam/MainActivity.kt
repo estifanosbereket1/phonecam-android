@@ -606,3 +606,4 @@ class MainActivity : AppCompatActivity() {
 # auto start
 # quality selector
 # preview thumbnail
+# keep screen on
