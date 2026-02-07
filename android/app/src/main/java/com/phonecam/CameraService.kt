@@ -319,3 +319,4 @@ class CameraService : Service() {
 # bitrate adjust
 # surface release
 # cleanup
+# final cleanup
